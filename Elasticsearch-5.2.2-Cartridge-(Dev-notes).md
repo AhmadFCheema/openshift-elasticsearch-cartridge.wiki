@@ -71,6 +71,10 @@ The following represents the code changes that were made from [rbower](https://g
 
 * *elasticsearch/usr/NOTICE.txt* - Updated (presence of *NOTICE.txt* is a requirement of [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0) Section 4d).
 
+* *README.md* - For the URL used in `rhc app create` command commit ID was also included. This was done to direct the [Cartridge Reflector app](https://github.com/smarterclayton/cartridge-reflector) towards the [correct project branch](https://developers.openshift.com/get-involved/extend-openshift.html). Otherwise, by default the *master* branch gets used to create the app on OpenShift.
+
+so as to provide a static link to the cartridge, otherwise 
+
 ## Errors and Warnings
 
 * Creating a non-scalable app, for some reason, caused the cartridge to fail running and for the desktop client to not even be able to connect to the app through SSH.
